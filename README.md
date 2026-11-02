@@ -62,8 +62,8 @@ _Automatically generated from my public GitHub repositories._
 
 | Project | Description | Language | Stars |
 |---|---|---|---:|
-| [**Flight-Booking**](https://github.com/AnuragJ05/Flight-Booking) | Open-source / personal project | Python | ⭐ 1 |
 | [**AnuragJ05**](https://github.com/AnuragJ05/AnuragJ05) | Config files for my GitHub profile. | — | ⭐ 0 |
+| [**Flight-Booking**](https://github.com/AnuragJ05/Flight-Booking) | Open-source / personal project | Python | ⭐ 1 |
 | [**PDF-Accessibility-Scanner**](https://github.com/AnuragJ05/PDF-Accessibility-Scanner) | Open-source / personal project | Python | ⭐ 0 |
 | [**-humanoid-agent-platform**](https://github.com/AnuragJ05/-humanoid-agent-platform) | Open-source / personal project | Python | ⭐ 0 |
 | [**league-backend-challenge**](https://github.com/AnuragJ05/league-backend-challenge) | Open-source / personal project | Go | ⭐ 0 |
