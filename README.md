@@ -62,6 +62,7 @@ _Automatically generated from my public GitHub repositories._
 
 | Project | Description | Language | Stars |
 |---|---|---|---:|
+| [**watsonx_adk**](https://github.com/AnuragJ05/watsonx_adk) | Open-source / personal project | — | ⭐ 0 |
 | [**AnuragJ05**](https://github.com/AnuragJ05/AnuragJ05) | Config files for my GitHub profile. | — | ⭐ 0 |
 | [**Flight-Booking**](https://github.com/AnuragJ05/Flight-Booking) | Open-source / personal project | Python | ⭐ 1 |
 | [**PDF-Accessibility-Scanner**](https://github.com/AnuragJ05/PDF-Accessibility-Scanner) | Open-source / personal project | Python | ⭐ 0 |
@@ -104,7 +105,7 @@ _Automatically generated from my public GitHub repositories._
 | [**Autentication-System**](https://github.com/AnuragJ05/Autentication-System) | Open-source / personal project | Python | ⭐ 0 |
 | [**Sign-Language-Converter**](https://github.com/AnuragJ05/Sign-Language-Converter) | Open-source / personal project | Python | ⭐ 0 |
 
-_Showing 41 public repositories (excluding forks and archived repositories)._ 
+_Showing 42 public repositories (excluding forks and archived repositories)._ 
 
 <!-- PROJECTS:END -->
 
